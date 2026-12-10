@@ -106,3 +106,6 @@ a:hover { color: var(--brand-ink); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 .prose th, .prose td { overflow-wrap: normal; word-break: keep-all; }
 .prose th:first-child, .prose td:first-child { min-width: 5.2em; }
+.prose img { display: block; max-width: 100%; height: auto; margin: 0 0 22px; border: 1px solid var(--line); border-radius: 12px; }
+.prose pre { background: var(--code-bg); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; overflow-x: auto; margin: 0 0 22px; line-height: 1.7; }
+.prose pre code { background: none; border: 0; padding: 0; font-size: 14.5px; white-space: pre; word-break: normal; overflow-wrap: normal; }
