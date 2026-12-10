@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero hero-small">
+  <div class="wrap">
+    <p class="eyebrow">주제</p>
+    <h1>{{ cat.name }}</h1>
+    <p class="lead">{{ cat.desc }}</p>
+  </div>
+</section>
+<section class="wrap section">
+  <ul class="post-list">
+  {% for p in cat.posts %}
+    <li class="post-card">
+      <a class="post-link" href="{{ p.url }}">
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description }}</p>
+        <span class="meta"><time datetime="{{ p.date_iso }}">{{ p.date_ko }}</time> · 읽는 데 약 {{ p.minutes }}분</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+  <p><a href="{{ site.base }}">← 글 전체 보기</a></p>
+</section>
+{% endblock %}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongbro-png.github.io/seller-it-note/sitemap.xml

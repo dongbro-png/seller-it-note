@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">1인 셀러 · 소상공인 실무 IT</p>
+    <h1>{{ site.name }}</h1>
+    <p class="lead">{{ site.tagline }}</p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">최근 글</h2>
+  <ul class="post-list">
+  {% for p in posts %}
+    <li class="post-card">
+      <a class="post-link" href="{{ p.url }}">
+        <span class="chip">{{ p.category.name }}</span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description }}</p>
+        <span class="meta"><time datetime="{{ p.date_iso }}">{{ p.date_ko }}</time> · 읽는 데 약 {{ p.minutes }}분</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">다루는 주제</h2>
+  <ul class="topic-grid">
+  {% for c in categories %}
+    <li class="topic">
+      {% if c.count %}<a href="{{ c.url }}"><strong>{{ c.name }}</strong></a>{% else %}<strong>{{ c.name }}</strong>{% endif %}
+      <p>{{ c.desc }}</p>
+      <span class="meta">{% if c.count %}글 {{ c.count }}편{% else %}글 준비 중{% endif %}</span>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}
