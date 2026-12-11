@@ -5,5 +5,6 @@
 <description>스마트스토어 1인 셀러와 소상공인을 위한 실무 IT 정보. 마진 계산 엑셀, 상세페이지 준비, 한글 문서 자동화를 다룹니다.</description>
 <language>ko</language>
 <atom:link href="https://dongbro-png.github.io/seller-it-note/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>상세페이지 외주 맡길 때 준비물 9가지와 복사해서 쓰는 의뢰서</title><link>https://dongbro-png.github.io/seller-it-note/posts/detail-page-brief-9/</link><guid isPermaLink="true">https://dongbro-png.github.io/seller-it-note/posts/detail-page-brief-9/</guid><pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate><category>상세페이지·AI 실무</category><description>상세페이지를 맡기기 전에 정리해 두면 디자이너가 다시 묻지 않는 9가지를 정리했습니다. 그대로 복사해서 쓰는 의뢰서 양식과 가상 브랜드 예시가 들어 있습니다.</description></item>
 <item><title>스마트스토어 수수료·배송비·부가세를 한 시트에 묶는 엑셀 수식 구조</title><link>https://dongbro-png.github.io/seller-it-note/posts/smartstore-fee-excel-formula/</link><guid isPermaLink="true">https://dongbro-png.github.io/seller-it-note/posts/smartstore-fee-excel-formula/</guid><pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate><category>마진·엑셀 정산</category><description>스마트스토어 Npay 수수료와 판매수수료가 어떤 금액에 붙는지 공식 도움말로 확인하고, 상품 한 줄에서 개당 남는 돈과 마진율이 나오는 엑셀 수식 5개를 정리했습니다. 예시 파일도 받을 수 있습니다.</description></item>
 </channel></rss>
