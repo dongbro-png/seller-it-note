@@ -25,6 +25,7 @@ SITE = {
     "lang": "ko",
     "operator": "셀러숫자연구소",
     "kmong_s2": "https://kmong.com/gig/901092",
+    "kmong_s1": "https://kmong.com/gig/900483",
     "repo_issues": "https://github.com/dongbro-png/seller-it-note/issues",
 }
 
