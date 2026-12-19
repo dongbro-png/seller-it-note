@@ -72,9 +72,9 @@ description: 상세페이지를 맡기기 전에 정리해 두면 디자이너�
 
 아래 두 장은 가상 브랜드로 만든 예시입니다. 실제 판매 상품이 아닙니다.
 
-![가상 브랜드 예시: 실리콘 조리도구 상세페이지]({{base}}assets/img/example-kitchen-tools.jpg)
+![가상 브랜드 예시: 실리콘 조리도구 상세페이지]({{base}}assets/img/example-kitchen-tools.jpg){: width="1080" height="1080" loading="lazy" }
 
-![가상 브랜드 예시: 반려견 노즈워크 담요 상세페이지]({{base}}assets/img/example-nosework-mat.jpg)
+![가상 브랜드 예시: 반려견 노즈워크 담요 상세페이지]({{base}}assets/img/example-nosework-mat.jpg){: width="1080" height="1080" loading="lazy" }
 
 상세페이지는 보통 이런 순서로 흘러갑니다.
 
